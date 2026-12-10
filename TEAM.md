@@ -26,7 +26,7 @@ Lịch này phân vai luân phiên cho bốn người; vòng 2 giữ tác giả 
 python scripts/session.py local/frames.txt Nhan1724 Hungcui damtranminhquang125-oss ntha291 --out ket-qua/schedule.csv
 ```
 
-Lệnh in SHA256 danh sách frame ra terminal; ghi giá trị đó vào `ket-qua/session.md`. Chỉ sau khi có danh sách Coach mới chạy lệnh này; không tự chọn frame từ `Data-VF` thay cho phân công.
+Lệnh in SHA256 danh sách frame ra terminal; ghi giá trị đó vào `ket-qua/session.md`. Hiện `local/frames.txt` là danh sách nhóm tự chọn để chuẩn bị lịch, chưa được Coach xác nhận. Nếu Coach giao frame khác, thay danh sách rồi tạo lại lịch trước khi mở task/nộp hồ sơ.
 
 ## Cách phối hợp và bàn giao
 
