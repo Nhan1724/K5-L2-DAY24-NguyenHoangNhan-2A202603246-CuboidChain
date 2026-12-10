@@ -20,7 +20,13 @@ Mỗi người tự ghi phần việc và chỉ số cải thiện của mình v
 | L3 | damtranminhquang125-oss | ntha291 | Nhan1724 | Nhan1724 | ntha291 |
 | L4 | ntha291 | Nhan1724 | Hungcui | Hungcui | Nhan1724 |
 
-Lịch này phân vai luân phiên cho bốn người; vòng 2 giữ tác giả và sáu frame của mỗi phần việc, đồng thời đổi K1/K2. Hungcui tạo lịch chính thức từ danh sách frame Coach giao bằng `scripts/session.py`; dùng đúng thứ tự bốn bí danh trong bảng trên để lịch CSV khớp phân công. Không tự điền hoặc đoán mã frame trước khi nhận danh sách của Coach.
+Lịch này phân vai luân phiên cho bốn người; vòng 2 giữ tác giả và sáu frame của mỗi phần việc, đồng thời đổi K1/K2. Hungcui nhận **24 mã frame chính thức từ Coach** (mỗi mã một dòng trong `local/frames.txt`, theo thứ tự Coach giao), rồi chạy từ thư mục gốc repo:
+
+```sh
+python scripts/session.py local/frames.txt Nhan1724 Hungcui damtranminhquang125-oss ntha291 --out ket-qua/schedule.csv
+```
+
+Lệnh in SHA256 danh sách frame ra terminal; ghi giá trị đó vào `ket-qua/session.md`. Chỉ sau khi có danh sách Coach mới chạy lệnh này; không tự chọn frame từ `Data-VF` thay cho phân công.
 
 ## Cách phối hợp và bàn giao
 
