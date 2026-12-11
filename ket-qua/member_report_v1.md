@@ -53,3 +53,35 @@ Theo phân công nhóm, ở vòng 2 và chặng nghiệm thu tôi phụ trách t
 ## Tự đánh giá và việc tiếp theo
 
 Tôi đã hoàn tất toàn bộ phần việc thuộc phạm vi cá nhân có dữ liệu đầu vào (`r0_L4.csv`, `r1_L4_T.csv`, `r1_L3_K1.csv`, `audit_log_r1.csv`, `qc5.csv`, `qc5-frames.csv`, `decision.md`, `ket-qua/TEAM.md`). Sau khi đồng đội bổ sung các snapshot vòng 1 còn thiếu, `checks.py`, `guideline_v1.md` và bộ snapshot vòng 2, tôi sẽ hoàn tất vòng 2 cho `L4`/`L2`/`L3`, chạy lại QC 5 trên bộ `r2_L*_K2.csv` đã khóa, điền `gold_report.md` khi Coach chiếu Gold và hoàn thiện `present.pdf`.
+
+---
+
+# Báo cáo cá nhân v1 · Nguyễn Quốc Hưng
+
+**MSSV:** `2A202604038`
+
+**Tài khoản:** `Hungcui`
+
+**Nhóm:** N36 · L2
+
+## Phần việc vòng 2 và kiểm chéo
+
+Theo lịch `schedule_r2.csv`, ở vòng 2 tôi giữ tác giả `L2`, kiểm lần 1 (`K1`) của `L4` và kiểm lần 2 (`K2`) của `L1`; đồng thời cập nhật `audit_log_r1.csv`, `audit_log_r2.csv` và báo cáo `audit_report_r1.json`, `audit_report_r2.json`.
+
+## Kết quả đối chiếu và chỉ số cải thiện
+
+| Artifact | Kết quả xác nhận |
+| --- | --- |
+| `schedule_r2.csv` | Đã tạo lịch vòng 2 đổi chỗ `K1/K2` đúng thứ tự 4 bí danh. |
+| `audit_log_r1.csv` & `audit_report_r1.json` | Tổng **62 dòng audit** đủ mã, mức và bằng chứng (`25` dòng `L1/K1`, `21` dòng `L4/K2` của `Hungcui`; `16` dòng `L3/K1` của `ntha291`). Sau chỉnh sửa ở `r1_L1_K1.csv` và `r1_L4_K2.csv`, cả hai snapshot đều còn **0 cờ `E2`**. |
+| `r2_L1_K2.csv` & `audit_log_r2.csv` | Kiểm K2 vòng 2 cho `L1` (`r2_L1_K1.csv`, 85 cuboid): ghi **15 dòng audit** (`8 E2`, `7 E3`, `co_bi_script_co=co`); đã hạ đáy toàn bộ `8` hộp `E2`, bản `r2_L1_K2.csv` còn **0 cờ `E2`** (giữ `7 E3` chờ camera). |
+| `r2_L2_T.csv` | Tác giả `L2` vòng 2 (65 cuboid, 64 ≤50 m): sửa hết 2 lỗi đáy `E2` (`s02f00` ID `2953`, `s02f20` ID `2992`), chạy lại `checks_starter.py` còn **0 cờ (`E2=0, E3=0, E6=0`)**. |
+
+- **Kết quả chỉ số theo dõi (`E2` trên 10 cuboid ≤50 m ở `L2`):**
+  - Vòng 1 (`r1_L2_K1.csv`): **`0,31`** (`2 / 64`)
+  - Vòng 2 (`r2_L2_T.csv`): **`0,00`** (`0 / 64`)
+  - Mục tiêu: `0,00` → **Đạt `100%` mục tiêu cải thiện (`(0,00 - 0,31) / (0,00 - 0,31) = 1,00`)**.
+
+## Việc còn lại chờ đồng đội chốt vòng 2
+
+- Hiện vẫn còn thiếu `r1_L2_K2.csv` (`ntha291`), `r1_L3_K2.csv` (`Nhan1724`), `r1_L4_K1.csv` (`Nhan1724`), các snapshot vòng 2 còn lại (`r2_L2_K1/K2`, `r2_L3_*`, `r2_L4_*`), `checks.py` + `script_report.md` (`damtranminhquang125-oss`), `guideline_v1.md` + `cr_form.csv`, và bản chốt QC 5 / `present.pdf` trước khi `labkit --checkpoint submit` đạt.

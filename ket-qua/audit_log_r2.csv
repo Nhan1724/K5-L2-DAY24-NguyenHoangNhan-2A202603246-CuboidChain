@@ -1,0 +1,16 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f00,2869,Car,Nhan1724,Hungcui,3,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% (w=2.69m ngoai [1.44, 2.42]m); giu de xac minh camera.",co
+2,L1,s01f00,2877,Bus,Nhan1724,Hungcui,3,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% (l=8.44m ngoai [8.50, 21.27]m); giu de xac minh camera.",co
+2,L1,s01f10,2881,Car,Nhan1724,Hungcui,3,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% (l=3.04m ngoai [3.23, 6.09]m); giu de xac minh camera.",co
+2,L1,s01f10,2885,Cyclist,Nhan1724,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.04m lech ground_z=-1.71m (dz=+0.67m); ha/chinh ve z=-0.8399m giu h=1.74m.,co
+2,L1,s01f10,2886,Car,Nhan1724,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.90m lech ground_z=-0.82m (dz=-1.08m); ha/chinh ve z=-0.1480m giu h=1.34m.,co
+2,L1,s01f10,2886,Car,Nhan1724,Hungcui,3,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% (l=2.91m ngoai [3.23, 6.09]m); giu de xac minh camera.",co
+2,L1,s01f10,2888,Pedestrian,Nhan1724,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.42m lech ground_z=-1.74m (dz=+0.31m); ha/chinh ve z=-0.8619m giu h=1.75m.,co
+2,L1,s01f10,2889,Car,Nhan1724,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.72m lech ground_z=-0.94m (dz=-0.78m); ha/chinh ve z=-0.2578m giu h=1.36m.,co
+2,L1,s01f10,2891,Car,Nhan1724,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.41m lech ground_z=-1.76m (dz=+0.35m); ha/chinh ve z=-0.9794m giu h=1.56m.,co
+2,L1,s01f20,2905,Car,Nhan1724,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.73m lech ground_z=-2.19m (dz=+0.46m); ha/chinh ve z=-1.2187m giu h=1.95m.,co
+2,L1,s01f30,2918,Car,Nhan1724,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-2.01m lech ground_z=-1.54m (dz=-0.47m); ha/chinh ve z=-0.5235m giu h=2.04m.,co
+2,L1,s01f30,2918,Car,Nhan1724,Hungcui,3,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% (w=2.42m ngoai [1.44, 2.42]m); giu de xac minh camera.",co
+2,L1,s01f40,2930,Cyclist,Nhan1724,Hungcui,3,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% (l=1.09m ngoai [1.36, 4.02]m); giu de xac minh camera.",co
+2,L1,s01f50,2946,Car,Nhan1724,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.39m lech ground_z=-1.84m (dz=+0.45m); ha/chinh ve z=-1.1092m giu h=1.45m.,co
+2,L1,s01f50,2948,Pedestrian,Nhan1724,Hungcui,3,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% (l=1.06m ngoai [0.26, 1.03]m); giu de xac minh camera.",co

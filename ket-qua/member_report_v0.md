@@ -65,3 +65,37 @@ Tôi chọn **số cờ lỗi đáy (`E2`) trên 10 cuboid ≤50 m ở phần vi
 ## Bài học và hành động
 
 Khi căn hộp trên CVAT 3D dễ bỏ qua độ hở đáy >0,30 m ở các xe xa (`>20 m`) và dễ làm nghiêng nhẹ trục `rx/ry` khi kéo ở góc nhìn bên. Trước khi xuất snapshot vòng 2, tôi sẽ chạy `checks.py` để kiểm tra riêng đáy (`E2`) và hạ cả khối hộp về hàng điểm mặt đường, đồng thời giữ nguyên chiều cao `h`.
+
+---
+
+# Báo cáo cá nhân v0 · Nguyễn Quốc Hưng
+
+**MSSV:** `2A202604038`
+
+**Tài khoản:** `Hungcui`
+
+**Nhóm:** N36 · L2
+
+## Vai trò và phần việc
+
+Tôi phụ trách điều phối lịch chuyền (`session.md`, `schedule.csv`, `schedule_r2.csv`), xuất/lưu snapshot và gom `audit_log_r1.csv`, `audit_log_r2.csv`; đồng thời theo lịch vòng 1 là tác giả `L2`, kiểm lần 1 (`K1`) của `L1` và kiểm lần 2 (`K2`) của `L4`.
+
+## Kết quả có thể đối chiếu trong repo
+
+| Bằng chứng | Kết quả |
+| --- | --- |
+| `session.md` & `schedule.csv` | Khởi tạo từ `local/frames.txt` (24 frame, SHA256 `dc642721581575eaf0b0daadd85654300408f34c7d4fc99934dd6f13ba6109fa`), đủ 4 vai luân phiên `L1–L4`. |
+| `r0_L2.csv` & `r1_L2_T.csv` | 74 cuboid pre-label trên 6 frame `L2` (`s02f00`–`s02f50`); sau lượt tác giả còn 67 cuboid (`prelabel.py cost`: giữ 43, sửa 12, xóa 19, thêm 12, chi phí sửa `23,7/67`, tiết kiệm `64,6%`). |
+| `r1_L1_K1.csv` & `audit_log_r1.csv` | Kiểm K1 cho `L1` (95 cuboid): ghi **25 dòng audit** đủ mã, mức, rule ID (`19 E2` đã hạ đáy về mặt đường, `4 E3`, `2 E6` giữ chờ xác minh camera). |
+| `r1_L4_K2.csv` & `audit_log_r1.csv` | Kiểm K2 cho `L4` (95 cuboid, 94 ≤50 m): ghi **21 dòng audit** đủ mã, mức, rule ID (`20 E2` đã hạ đáy, `1 E3` giữ chờ xác minh). |
+
+## Chỉ số theo dõi cho vòng 2
+
+Tôi chọn **số cờ lỗi đáy (`E2`) trên 10 cuboid ≤50 m ở phần việc `L2`** làm chỉ số theo dõi cá nhân (đồng nhất đơn vị so với `L4`).
+
+- **Số vòng 1 (`r1_L2_K1.csv`):** `2 / 64 = 0,31` cờ/10 hộp (`3,1%`, tại `s02f00` box `2953` và `s02f20` box `2992`).
+- **Mục tiêu vòng 2 (`r2_L2_T.csv`):** `0,00` cờ/10 hộp (`0%` lỗi đáy `E2`).
+
+## Bài học và hành động
+
+Lỗi đáy `E2` chiếm đa số ở cả `L1` (19 hộp) và `L4` (20 hộp) khi gán từ point cloud thưa ở xa. Trước khi xuất snapshot vòng 2, tôi chạy `checks_starter.py` trực tiếp trên `Data-VF` để rà điểm nền từng hộp và hạ đúng `z_bot` về `ground_z` giữ nguyên `h`.
