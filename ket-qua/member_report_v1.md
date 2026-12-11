@@ -6,19 +6,29 @@
 
 **Nhóm:** N36 · L2
 
-## Phần việc
+## Vai trò và phần việc được giao
 
-Tôi phụ trách cập nhật guideline sau khi nhóm duyệt thay đổi, rà mã lỗi và bằng chứng trong audit; đồng thời theo lịch vòng 2 là tác giả L1, K1 của L3 và K2 của L4. Tôi tự xác nhận đã hoàn thành phần việc cá nhân được giao.
+Tôi phụ trách guideline, quy ước mã lỗi và rà bằng chứng audit; theo lịch vòng 1 là tác giả L1, K2 của L3 và K1 của L4. Vòng 2 phân công tôi làm tác giả L1, K1 của L3 và K2 của L4. Đây là phân công; mức hoàn thành bên dưới chỉ ghi nhận phần có artifact kiểm chứng được.
 
-## Đối chiếu kết quả
+## Kết quả có thể đối chiếu
 
-Chỉ số đã chọn ở báo cáo v0 là tỷ lệ dòng audit có đủ mã lỗi, mức độ và bằng chứng quan sát được, mục tiêu ít nhất 90%. Hiện repo chưa có `guideline_v1.md`, `audit_log_r2.csv` hoặc snapshot vòng 2 của L1/L3/L4; audit vòng 1 cũng chỉ có hàng tiêu đề. Vì vậy chưa có tử số và mẫu số phù hợp để tính tỷ lệ hoặc xác nhận mức đạt mục tiêu.
+| Artifact | Kết quả hiện có |
+| --- | --- |
+| `guideline_v0.md` | Có 5 quy tắc gán nhãn `R-NHA-01`–`R-NHA-05` và quy ước mã lỗi `E1`–`E8`. |
+| `r0_L1.csv` | 214 cuboid trên 6 frame. |
+| `r1_L1_T.csv` | 95 cuboid trên 6 frame, ít hơn r0 119 cuboid; chênh lệch số lượng không tự chứng minh chất lượng tăng. |
+| `r1_L1_K1.csv` | 95 cuboid; nội dung trùng snapshot T. Chưa có `r1_L1_K2.csv`. |
+| `audit_log_r1.csv` | 16/16 dòng có mã lỗi, mức, rule ID trong ghi chú và bằng chứng; toàn bộ thuộc L3/K1 của `ntha291`. Không có dòng audit thuộc phần việc kiểm của tôi. |
 
-Để hoàn tất đối chiếu trong hồ sơ nhóm, cần bổ sung guideline v1 đã được duyệt, audit có bằng chứng và các snapshot vòng 2 đúng lượt. Tôi không ghi tỷ lệ cải thiện hoặc số lỗi đã xử lý khi chưa có các dữ liệu này.
+Chưa có guideline v1, audit vòng 2, snapshots vòng 2, hoặc đủ snapshots vòng 1 để xác nhận các lượt K2 L3/K1 L4. `audit_log_r2.csv` và `schedule_r2.csv` cũng chưa có. CVAT local tại `localhost:8080` không phản hồi trong lần kiểm tra ngày 11/12/2026; do đó tôi không thể mở task để thực hiện hay xác nhận chỉnh sửa L1 tiếp theo. Các tệp dữ liệu CVAT/ảnh trong `Data-VF` không được đưa vào commit.
 
-## Tự đánh giá
+## Chỉ số theo dõi và giới hạn đánh giá
 
-Tôi đã hoàn thành phần việc theo tự xác nhận cá nhân. Bài học tôi áp dụng là gắn mọi kết luận với frame, ID và bằng chứng quan sát được; giữ nguyên snapshot theo lượt; và chỉ áp dụng thay đổi guideline sau khi nhóm duyệt. Các chỉ số và lượt kiểm còn thiếu artifact cần được cập nhật vào fork để báo cáo có thể kiểm chứng.
+Chỉ số đã chọn ở v0 là tỷ lệ dòng audit có đủ mã lỗi, mức độ và bằng chứng, mục tiêu ít nhất 90%. Trên 16 dòng audit hiện có, tỷ lệ đầy đủ là **16/16 = 100%**. Tuy nhiên, các dòng này đều thuộc lượt L3/K1 do thành viên khác thực hiện, nên đây là tỷ lệ của artifact audit hiện có, **không phải phép đo kết quả cá nhân của tôi**. Không có audit thuộc lượt của tôi để lập baseline cá nhân hay xác nhận đạt mục tiêu.
+
+## Tự đánh giá và việc cần tiếp tục
+
+Tôi đã chuẩn bị guideline v0 và phần hồ sơ L1 có thể kiểm chứng. Việc rà audit của tôi và tác giả L1 ở các vòng cần đối chiếu với task CVAT và snapshot đúng lượt; hiện hồ sơ chưa có các bằng chứng đó. Bước tiếp theo là khôi phục quyền truy cập task, hoàn tất lượt được phân công, ghi audit theo mã lỗi/mức/bằng chứng, lưu snapshot bất biến, rồi cập nhật guideline v1 sau khi có thay đổi được nhóm duyệt.
 
 ---
 
