@@ -93,3 +93,33 @@ Theo lịch `schedule_r2.csv`, ở vòng 2 tôi giữ tác giả `L2`, kiểm l�
 ## Việc còn lại chờ đồng đội chốt vòng 2
 
 - Tôi đã hoàn tất toàn bộ phần việc của `Hungcui` (T1, lịch/audit, L2 T vòng 1 & 2, L1 K1/K2, L4 K2/K1). Còn chờ `r1_L3_K2.csv` & `r1_L4_K1.csv` & `r2_L1_T.csv` & `r2_L3_K1.csv` & `r2_L4_K2.csv` & `guideline_v1.md` + `cr_form.csv` (`Nhan1724`), `r2_L2_K2.csv` & `r2_L3_T.csv` & `checks.py` + `script_report.md` (`damtranminhquang125-oss`), `r2_L3_K2.csv` & `gold_report.md` + `present.pdf` (`ntha291`).
+
+# Báo cáo cá nhân v1 · Đàm Trần Minh Quang
+
+**MSSV:** `2A202603336`
+
+**Tài khoản:** `damtranminhquang125-oss`
+
+**Nhóm:** N36 · L2
+
+## Phần việc vòng 2 và sprint script
+
+Theo `TEAM.md` và `schedule_r2.csv`, tôi phụ trách hoàn thiện `ket-qua/checks.py` (6 luật), báo cáo `ket-qua/script_report.md` và tổng hợp số liệu điểm yếu/hành động; đồng thời ở vòng 2 là tác giả `L3`, kiểm lần 1 (`K1`) của `L1` và kiểm lần 2 (`K2`) của `L2`.
+
+## Kết quả đối chiếu
+
+| Artifact | Kết quả xác nhận |
+| --- | --- |
+| `checks.py`, `script_eval_r1.json`, `flags_eval_r1.csv`, `script_report.md` | Hoàn thiện `6` luật (`R_DAY`, `R_SIZE`, `R_PTS`, `R_HEADING`, `R_CLASS`, `R_CENTER`); chạy đánh giá trên 8 snapshot vòng 1 đạt recall **`43/43 = 1,000`**, precision tối thiểu **`43/821 = 0,052`** (riêng 3 luật starter: `43/96 = 0,448`), kèm phân tích 3 ca đúng, 3 ca nhầm và 3 ca tự tạo minh họa cho 3 luật mới. |
+| `r2_L1_K1.csv` & `audit_log_r2.csv` | Xuất snapshot `K1` vòng 2 của `L1` (`85` cuboid `≤ 50 m`); lượt `K2` (`Hungcui`) ghi nhận còn tồn **`15` lỗi** (`8 E2`, `7 E3`, `15/15` có `co_bi_script_co=co`) chưa xử lý hết trước khi chuyền. |
+| `r2_L2_K2.csv` | Hoàn tất snapshot `K2` vòng 2 của `L2` (`65` cuboid, `64 ≤ 50 m`, bản sạch `0` cờ `E2`/`E3`/`E6`). |
+| `r2_L3_T.csv` | Hiện có `78` cuboid (`77 ≤ 50 m`), nhưng tọa độ còn trùng `r1_L3_T.csv` (chưa hoàn tất hạ `6 E2` và rà camera `10 E3`). |
+
+- **Chỉ số theo dõi cá nhân (`E3` trên 10 cuboid `≤ 50 m` ở `L3`):**
+  - Vòng 1 (`r1_L3_T.csv`): **`1,30`** (`10 / 77`).
+  - Vòng 2 hiện tại (`r2_L3_T.csv`): **`1,30`** (`10 / 77`) — chưa cập nhật sau chỉnh sửa.
+  - Mục tiêu đề ra: `≤ 0,40` → **Mức đạt hiện tại: `0,00` (`0%`)**.
+
+## Tự đánh giá và việc cần tiếp tục
+
+Tôi đã hoàn tất toàn bộ hồ sơ sprint script (`checks.py`, `script_eval_r1.json`, `flags_eval_r1.csv`, `script_report.md`), bảng tổng hợp điểm yếu/hành động, cùng các snapshot `r1_L1_K2.csv`, `r1_L2_K1.csv`, `r2_L1_K1.csv`, `r2_L2_K2.csv`. Điểm cần khắc phục ngay trước khi chốt bản v1 là: (1) chạy lại cổng QC trên `L3` để hạ hết `6` lỗi `E2` và rà camera `10` lỗi `E3` (`Cyclist`/`Bus`) nhằm cập nhật `r2_L3_T.csv`, (2) luôn chạy `checks.py` trước khi chuyền khi đóng vai `K1` (tránh để sót `8 E2` như trên `r2_L1_K1.csv`), và (3) chạy `script_eval.py --round 2` ngay sau khi nhóm đủ 8 snapshot vòng 2 (`_T`/`_K1`).
