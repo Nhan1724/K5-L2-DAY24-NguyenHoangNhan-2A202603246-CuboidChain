@@ -1,1 +1,17 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L3,s03f00,2478,Cyclist,damtranminhquang125-oss,ntha291,2,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.23m lech mat duong ground_z=-1.67m (dz=+0.44m > 0.30m); ha ca hop giu h=1.47m -> z=-0.9307m.
+1,L3,s03f00,2478,Cyclist,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: l=1.22m ngoai [1.36, 4.02]m; can xac minh lai bang camera tren CVAT tac gia truoc khi doi kich thuoc."
+1,L3,s03f00,2486,Car,damtranminhquang125-oss,ntha291,2,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.26m lech mat duong ground_z=-1.61m (dz=+0.36m > 0.30m); ha ca hop giu h=1.50m -> z=-0.8625m.
+1,L3,s03f10,2493,Car,damtranminhquang125-oss,ntha291,2,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.36m lech mat duong ground_z=-1.98m (dz=+0.62m > 0.30m); ha ca hop giu h=1.54m -> z=-1.2109m.
+1,L3,s03f10,2501,Cyclist,damtranminhquang125-oss,ntha291,2,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.58m lech mat duong ground_z=-1.98m (dz=+0.40m > 0.30m); ha ca hop giu h=1.58m -> z=-1.1906m.
+1,L3,s03f10,2501,Cyclist,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: l=1.32m ngoai [1.36, 4.02]m; can xac minh lai bang camera tren CVAT tac gia truoc khi doi kich thuoc."
+1,L3,s03f10,2503,Cyclist,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: w=0.42m ngoai [0.42, 1.72]m; can xac minh lai bang camera tren CVAT tac gia truoc khi doi kich thuoc."
+1,L3,s03f20,2513,Car,damtranminhquang125-oss,ntha291,2,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.33m lech mat duong ground_z=-1.67m (dz=+0.34m > 0.30m); ha ca hop giu h=1.69m -> z=-0.8276m.
+1,L3,s03f20,2526,Cyclist,damtranminhquang125-oss,ntha291,2,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.20m lech mat duong ground_z=-1.55m (dz=+0.35m > 0.30m); ha ca hop giu h=1.54m -> z=-0.7808m.
+1,L3,s03f20,2526,Cyclist,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: l=1.21m ngoai [1.36, 4.02]m; can xac minh lai bang camera tren CVAT tac gia truoc khi doi kich thuoc."
+1,L3,s03f20,2654,Bus,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: l=6.08m ngoai [8.50, 21.27]m; nghi ngo sai lop theo R-NHA-05 (can doi chieu camera)."
+1,L3,s03f20,2659,Pedestrian,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: l=1.11m ngoai [0.26, 1.03]m; can xac minh lai bang camera tren CVAT tac gia truoc khi doi kich thuoc."
+1,L3,s03f20,2664,Cyclist,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: l=0.98m ngoai [1.36, 4.02]m; can xac minh lai bang camera tren CVAT tac gia truoc khi doi kich thuoc."
+1,L3,s03f20,2665,Cyclist,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: l=1.06m ngoai [1.36, 4.02]m; can xac minh lai bang camera tren CVAT tac gia truoc khi doi kich thuoc."
+1,L3,s03f30,2666,Bus,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: w=3.60m ngoai [2.12, 3.56]m; nghi ngo sai lop theo R-NHA-05 (can doi chieu camera)."
+1,L3,s03f50,2638,Car,damtranminhquang125-oss,ntha291,2,E3,chinh,khong,T,"[R-NHA-03] Kich thuoc vuot nguong +/-15% Day 13: w=1.30m ngoai [1.44, 2.42]m; can xac minh lai bang camera tren CVAT tac gia truoc khi doi kich thuoc."

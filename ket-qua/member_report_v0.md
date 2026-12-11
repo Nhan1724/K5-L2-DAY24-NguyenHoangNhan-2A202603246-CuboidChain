@@ -28,3 +28,40 @@ Tôi chọn **tỷ lệ dòng audit có đủ mã lỗi, mức độ và bằng 
 ## Bài học và hành động
 
 Giữ nguyên snapshot từng lượt, ghi audit ngay khi kiểm và mô tả bằng chứng cụ thể cho từng mã lỗi. Với ca thiếu căn cứ, chuyển phân xử thay vì ghi lỗi đã xác nhận. Trước khi khóa vòng 2, kiểm tra audit có đủ mã, mức và bằng chứng; lưu snapshot L3/L4 đúng lượt để nhóm có thể kiểm chứng.
+
+---
+
+# Báo cáo cá nhân v0 · Nguyễn Thế Anh
+
+**MSSV:** `2A202603242`
+
+**Tài khoản:** `ntha291`
+
+**Nhóm:** N36 · L2
+
+## Vai trò và phần việc
+
+Tôi phụ trách nghiệm thu QC 5 (`qc5.csv`, `qc5-frames.csv`, `decision.md`), kiểm tra `gold_report.md`, `present.pdf` và checkpoint nộp; đồng thời theo lịch vòng 1 là tác giả `L4`, kiểm lần 1 (`K1`) của `L3` và kiểm lần 2 (`K2`) của `L2`.
+
+## Kết quả có thể đối chiếu trong repo
+
+| Bằng chứng | Kết quả |
+| --- | --- |
+| `r0_L4.csv` | 99 cuboid pre-label trên 6 frame `L4` (`s04f00`–`s04f50`). |
+| `r1_L4_T.csv` | 95 cuboid (94 cuboid ≤50 m) sau lượt tác giả; `prelabel.py cost`: giữ `70`, sửa `13`, xóa `16`, thêm `12`, chi phí sửa `23,3/95` (tiết kiệm `75,5%`). Chạy `checks_starter.py`: `21` cờ (`20` `E2`, `1` `E3`). |
+| `r1_L3_K1.csv` & `audit_log_r1.csv` | Rà `r1_L3_T.csv` (78 cuboid, 77 ≤50 m): ghi **16 dòng audit** đủ mã, mức, rule ID và số đo LiDAR (`6` `E2` đã hạ đáy ở `r1_L3_K1.csv`, còn `0` cờ `E2`; `10` `E3` ghi giữ chờ đối chiếu camera). |
+| `qc5.csv`, `qc5-frames.csv`, `decision.md` | Chuẩn bị bộ đánh giá QC 5 sơ bộ trên 64 cuboid (`16` mỗi phần việc, `seed=24`) và 8 frame quét: tỷ lệ lỗi chính `16/64 (25,00%)`, quyết định **`Hold`** do chưa khóa bộ `r2_L*_K2.csv` và còn lỗi hình học >5%. |
+| `ket-qua/TEAM.md` | Đã chép bảng phân công vào hồ sơ nhóm. |
+
+Hiện repo chưa có `r1_L2_K1.csv` từ lượt kiểm trước của `L2`, nên lượt **K2 của `L2`** chưa có artifact đầu vào để thực hiện.
+
+## Chỉ số theo dõi cho vòng 2
+
+Tôi chọn **số cờ lỗi đáy (`E2`) trên 10 cuboid ≤50 m ở phần việc `L4`** làm chỉ số theo dõi cá nhân.
+
+- **Số vòng 1 (`r1_L4_T.csv`):** `20 / 94 = 2,13` cờ/10 hộp (`21,3%`).
+- **Mục tiêu vòng 2 (`r2_L4_T.csv`):** `≤ 0,50` cờ/10 hộp (`≤ 5,0%`).
+
+## Bài học và hành động
+
+Khi căn hộp trên CVAT 3D dễ bỏ qua độ hở đáy >0,30 m ở các xe xa (`>20 m`) và dễ làm nghiêng nhẹ trục `rx/ry` khi kéo ở góc nhìn bên. Trước khi xuất snapshot vòng 2, tôi sẽ chạy `checks.py` để kiểm tra riêng đáy (`E2`) và hạ cả khối hộp về hàng điểm mặt đường, đồng thời giữ nguyên chiều cao `h`.
