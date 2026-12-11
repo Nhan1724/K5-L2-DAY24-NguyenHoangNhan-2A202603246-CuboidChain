@@ -83,6 +83,7 @@ Theo lịch `schedule_r2.csv`, ở vòng 2 tôi giữ tác giả `L2`, kiểm l�
 | `audit_log_r1.csv` & `audit_report_r1.json` | Tổng **62 dòng audit** đủ mã, mức và bằng chứng (`25` dòng `L1/K1`, `21` dòng `L4/K2` của `Hungcui`; `16` dòng `L3/K1` của `ntha291`). Sau chỉnh sửa ở `r1_L1_K1.csv` và `r1_L4_K2.csv`, cả hai snapshot đều còn **0 cờ `E2`**. |
 | `r2_L1_K2.csv` & `audit_log_r2.csv` | Kiểm K2 vòng 2 cho `L1` (`r2_L1_K1.csv`, 85 cuboid): ghi **15 dòng audit** (`8 E2`, `7 E3`, `co_bi_script_co=co`); đã hạ đáy toàn bộ `8` hộp `E2`, bản `r2_L1_K2.csv` còn **0 cờ `E2`** (giữ `7 E3` chờ camera). |
 | `r2_L2_T.csv` | Tác giả `L2` vòng 2 (65 cuboid, 64 ≤50 m): sửa hết 2 lỗi đáy `E2` (`s02f00` ID `2953`, `s02f20` ID `2992`), chạy lại `checks_starter.py` còn **0 cờ (`E2=0, E3=0, E6=0`)**. |
+| `r2_L4_K1.csv` | Kiểm K1 vòng 2 cho `L4` (`r2_L4_T.csv`, 95 cuboid / 94 ≤50 m): chạy `checks_starter.py` trên `Data-VF` đạt **0 cờ (`E2=0, E3=0, E6=0`)**, xác nhận bản sạch và xuất `r2_L4_K1.csv`. |
 
 - **Kết quả chỉ số theo dõi (`E2` trên 10 cuboid ≤50 m ở `L2`):**
   - Vòng 1 (`r1_L2_K1.csv`): **`0,31`** (`2 / 64`)
@@ -91,4 +92,4 @@ Theo lịch `schedule_r2.csv`, ở vòng 2 tôi giữ tác giả `L2`, kiểm l�
 
 ## Việc còn lại chờ đồng đội chốt vòng 2
 
-- Hiện vẫn còn thiếu `r1_L2_K2.csv` (`ntha291`), `r1_L3_K2.csv` (`Nhan1724`), `r1_L4_K1.csv` (`Nhan1724`), các snapshot vòng 2 còn lại (`r2_L2_K1/K2`, `r2_L3_*`, `r2_L4_*`), `checks.py` + `script_report.md` (`damtranminhquang125-oss`), `guideline_v1.md` + `cr_form.csv`, và bản chốt QC 5 / `present.pdf` trước khi `labkit --checkpoint submit` đạt.
+- Tôi đã hoàn tất toàn bộ phần việc của `Hungcui` (T1, lịch/audit, L2 T vòng 1 & 2, L1 K1/K2, L4 K2/K1). Còn chờ `r1_L3_K2.csv` & `r1_L4_K1.csv` & `r2_L1_T.csv` & `r2_L3_K1.csv` & `r2_L4_K2.csv` & `guideline_v1.md` + `cr_form.csv` (`Nhan1724`), `r2_L2_K2.csv` & `r2_L3_T.csv` & `checks.py` + `script_report.md` (`damtranminhquang125-oss`), `r2_L3_K2.csv` & `gold_report.md` + `present.pdf` (`ntha291`).
