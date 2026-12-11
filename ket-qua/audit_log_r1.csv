@@ -61,3 +61,5 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L4,s04f30,1352,Car,ntha291,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.61m lech ground_z=-2.03m (dz=+0.43m); ha/chinh ve z=-1.2414m giu h=1.59m.
 1,L4,s04f30,1354,Car,ntha291,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.39m lech ground_z=-1.79m (dz=+0.39m); ha/chinh ve z=-1.0264m giu h=1.52m.
 1,L4,s04f50,1367,Car,ntha291,Hungcui,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.31m lech ground_z=-1.73m (dz=+0.42m); ha/chinh ve z=-1.0015m giu h=1.45m.
+1,L2,s02f00,2953,Car,Hungcui,ntha291,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.61m lech mat duong ground_z=-0.78m (dz=-0.83m); ha/chinh ve z=-0.1792m giu h=1.20m.
+1,L2,s02f20,2992,Car,Hungcui,ntha291,3,E2,chinh,co,T,[R-NHA-02] Day z_bot=-1.09m lech mat duong ground_z=-1.74m (dz=+0.65m); ha/chinh ve z=-1.0070m giu h=1.46m.

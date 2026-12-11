@@ -50,10 +50,9 @@ Tôi phụ trách nghiệm thu QC 5 (`qc5.csv`, `qc5-frames.csv`, `decision.md`)
 | `r0_L4.csv` | 99 cuboid pre-label trên 6 frame `L4` (`s04f00`–`s04f50`). |
 | `r1_L4_T.csv` | 95 cuboid (94 cuboid ≤50 m) sau lượt tác giả; `prelabel.py cost`: giữ `70`, sửa `13`, xóa `16`, thêm `12`, chi phí sửa `23,3/95` (tiết kiệm `75,5%`). Chạy `checks_starter.py`: `21` cờ (`20` `E2`, `1` `E3`). |
 | `r1_L3_K1.csv` & `audit_log_r1.csv` | Rà `r1_L3_T.csv` (78 cuboid, 77 ≤50 m): ghi **16 dòng audit** đủ mã, mức, rule ID và số đo LiDAR (`6` `E2` đã hạ đáy ở `r1_L3_K1.csv`, còn `0` cờ `E2`; `10` `E3` ghi giữ chờ đối chiếu camera). |
+| `r1_L2_K2.csv` & `audit_log_r1.csv` | Rà `r1_L2_K1.csv` (65 cuboid, 64 ≤50 m): ghi **2 dòng audit** `E2` cho `s02f00` #2953 (`dz=-0,83 m`) và `s02f20` #2992 (`dz=+0,65 m`), đã hạ đáy giữ nguyên `h` đưa cờ `E2`/`E3`/`E6` về **0** trên `r1_L2_K2.csv`. |
 | `qc5.csv`, `qc5-frames.csv`, `decision.md` | Chuẩn bị bộ đánh giá QC 5 sơ bộ trên 64 cuboid (`16` mỗi phần việc, `seed=24`) và 8 frame quét: tỷ lệ lỗi chính `16/64 (25,00%)`, quyết định **`Hold`** do chưa khóa bộ `r2_L*_K2.csv` và còn lỗi hình học >5%. |
 | `ket-qua/TEAM.md` | Đã chép bảng phân công vào hồ sơ nhóm. |
-
-Hiện repo chưa có `r1_L2_K1.csv` từ lượt kiểm trước của `L2`, nên lượt **K2 của `L2`** chưa có artifact đầu vào để thực hiện.
 
 ## Chỉ số theo dõi cho vòng 2
 
