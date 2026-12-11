@@ -98,3 +98,36 @@ Tôi chọn **số cờ lỗi đáy (`E2`) trên 10 cuboid ≤50 m ở phần vi
 ## Bài học và hành động
 
 Lỗi đáy `E2` chiếm đa số ở cả `L1` (19 hộp) và `L4` (20 hộp) khi gán từ point cloud thưa ở xa. Trước khi xuất snapshot vòng 2, tôi chạy `checks_starter.py` trực tiếp trên `Data-VF` để rà điểm nền từng hộp và hạ đúng `z_bot` về `ground_z` giữ nguyên `h`.
+
+# Báo cáo cá nhân v0 · Đàm Trần Minh Quang
+
+**MSSV:** `2A202603336`
+
+**Tài khoản:** `damtranminhquang125-oss`
+
+**Nhóm:** N36 · L2
+
+## Vai trò và phần việc
+
+Tôi phụ trách sprint script (`ket-qua/checks.py` với 6 luật, chạy đánh giá precision/recall và soạn `script_report.md`), tổng hợp số liệu điểm yếu/hành động; đồng thời theo lịch vòng 1 là tác giả `L3`, kiểm lần 1 (`K1`) của `L2` và kiểm lần 2 (`K2`) của `L1`.
+
+## Kết quả có thể đối chiếu trong repo
+
+| Bằng chứng | Kết quả |
+| --- | --- |
+| `r0_L3.csv` & `r1_L3_T.csv` | `186` cuboid pre-label trên 6 frame `L3` (`s03f00`–`s03f50`); sau lượt tác giả còn `78` cuboid (`77` cuboid `≤ 50 m`). |
+| `audit_log_r1.csv` (`L3/K1` của `ntha291`) | Ghi nhận **`16` lỗi** trên `r1_L3_T.csv`: **`10 E3`** (`6` `Cyclist`, `2` `Bus` `#2654`/`#2666`, `1` `Pedestrian` `#2659`, `1` `Car` `#2638`) và **`6 E2`** (đã được K1 hạ đáy). |
+| `r1_L2_K1.csv` & `audit_log_r1.csv` (`L2/K2`) | Kiểm `K1` cho `L2` (`65` cuboid, `64 ≤ 50 m`); còn sót **`2` lỗi `E2`** (`s02f00 #2953`, `s02f20 #2992`) được K2 (`ntha291`) phát hiện ở lượt 3. |
+| `r1_L1_K2.csv` | Xuất snapshot K2 cho `L1` (`85` cuboid `≤ 50 m`). |
+| `checks.py`, `script_eval_r1.json`, `flags_eval_r1.csv`, `script_report.md` | Hoàn thiện `6` luật (`R_DAY`, `R_SIZE`, `R_PTS`, `R_HEADING`, `R_CLASS`, `R_CENTER`); đo trên 8 snapshot vòng 1 đạt recall **`43/43 = 1,000`**, precision tối thiểu **`43/821 = 0,052`** (3 luật starter: `43/96 = 0,448`). |
+
+## Chỉ số theo dõi cho vòng 2
+
+Tôi chọn **số lỗi kích thước (`E3`) trên 10 cuboid `≤ 50 m` ở phần việc `L3`** làm chỉ số theo dõi cá nhân (chiếm `10/16 = 62,5%` tổng lỗi của `L3`).
+
+- **Số vòng 1 (`r1_L3_T.csv`):** `10 / 77 = 1,30` lỗi/10 hộp (`13,0%`).
+- **Mục tiêu vòng 2 (`r2_L3_T.csv`):** `≤ 0,40` lỗi/10 hộp (`≤ 4,0%`, giảm `≥ 69%`).
+
+## Bài học và hành động
+
+Các hộp `Cyclist` dễ bị co ngắn dưới ngưỡng `1,36 m` khi chỉ nhìn cụm điểm thưa mà không đối chiếu ảnh camera, còn `Bus` ngắn (`#2654 l=6,08 m`) dễ nhầm với `Truck`. Ở vòng 2, trước khi xuất `r2_L3_T.csv` tôi sẽ kiểm lại toàn bộ `10` hộp `E3` bằng camera theo bảng khoảng Day 13 (`DX-02`, `DX-03`) và chạy cổng QC `checks.py` để đưa cờ `E2` về `0` (đồng thời giữ nguyên `box_id` khi kiểm chéo theo `DX-04`).
